@@ -41,7 +41,7 @@ def add_code(text):
 add_md("# Two-Stage Liver & Tumour Segmentation Pipeline\\nThis notebook contains the complete source code for the cascaded 2D U-Net pipeline.")
 
 add_md("## 1. Environment Setup")
-add_code("!pip install torch torchvision numpy scipy scikit-image nibabel matplotlib pandas tqdm scikit-learn")
+add_code("!pip install torch torchvision numpy scipy scikit-image nibabel matplotlib pandas tqdm scikit-learn --break-system-packages")
 
 add_md("## 2. Imports and Configuration")
 add_code('''import os
